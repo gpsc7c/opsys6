@@ -1,0 +1,9 @@
+current job: make the messagetracker actually move the clock and make unblocking care about event wait.
+
+current bugfix 12/7: getting stuck on msgRcv
+term data is not being ignored, but we're never getting 1;
+msgTracker is not out of bounds
+
+
+
+next step: make the frame table update in order

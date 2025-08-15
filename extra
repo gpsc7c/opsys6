@@ -1,0 +1,8 @@
+message tracking
+			//check too see if a ps can be unblocked and
+			//who can have a msg sent to them
+			msgTracker = msgTrack(processTable, msgTracker, oint);
+			if(processTable[msgTracker].blocked){
+				msgTracker++;
+				continue;
+			}
